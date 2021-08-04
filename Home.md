@@ -1,4 +1,4 @@
-# OpenAir Sorbent Tester: 
+# OpenAir Sorbent Tester
 ## Open-Source Mini CO2 PPM Chamber Device
 
 Purpose: To increase access to testing the CO2 capture capacity of various chemicals for DACC (Direct Air Carbon Capture) Purposes
